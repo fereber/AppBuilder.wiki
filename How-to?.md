@@ -16,3 +16,18 @@ Tested: Virtualbox + Vagrant + Ubuntu 18.04 (ubuntu/bionic64 box) - 4GB Memory 2
 \* Generate a Diffie-Hellman parameter
 
 So running `AppBuilder lemp` for the first time and creating the first ssl server block takes about 10-15 minutes.
+
+## How to create self-signed certificate to simulate an HTTPS environment?
+
+Self-signed certificates are not used for production server, but useful for localhost development!
+
+
+1.  Make a server block wiht TLS on localhost with command: `AppBuilder -b example.loc --ssl`
+2.  Go to chrome://settings/certificates and import the `../example.loc/letsencrypt/example.loc-local-fullchain.crt` file to the Chrome\* web browser
+3.  Open your web browser and navigate to following url: <https://example.loc>
+
+\* Chrome supports the self signed certificates
+
+Something like that should be seen...
+
+![Valid Self-Signed Certificate - AppBuilder](https://raw.githubusercontent.com/wiki/fereber/AppBuilder/images/AppBuilder-example-valid-HTTPS.jpg)
