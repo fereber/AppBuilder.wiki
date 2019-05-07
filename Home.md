@@ -1,4 +1,4 @@
-Welcome to the AppBuilder wiki!
+Welcome to the [AppBuilder](https://github.com/fereber/AppBuilder) wiki!
 
 ![Desktop Main Menu - AppBuilder](https://raw.githubusercontent.com/wiki/fereber/AppBuilder/images/AppBuilder-DesktopMainMenu.png)
 
