@@ -17,7 +17,7 @@ Tested: Virtualbox + Vagrant + Ubuntu 18.04 (ubuntu/bionic64 box) - 4GB Memory 2
 
 So running `AppBuilder lemp` for the first time and creating the first ssl server block takes about 10-15 minutes.
 
-## How to create self-signed certificate to simulate an HTTPS environment?
+## How to create self-signed certificate to simulate a HTTPS environment?
 
 Self-signed certificates are not used for production server, but useful for localhost development!
 
