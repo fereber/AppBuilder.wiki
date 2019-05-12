@@ -21,7 +21,6 @@ So running `AppBuilder lemp` for the first time and creating the first ssl serve
 
 Self-signed certificates are not used for production server, but useful for localhost development!
 
-
 1.  Make a server block wiht TLS on localhost with command: `AppBuilder -b example.loc --ssl`
 2.  Go to chrome://settings/certificates and import the `../example.loc/letsencrypt/example.loc-local-fullchain.crt` file to the Chrome\* web browser
 3.  Open your web browser and navigate to following url: <https://example.loc>
@@ -31,3 +30,17 @@ Self-signed certificates are not used for production server, but useful for loca
 Something like that should be seen...
 
 ![Valid Self-Signed Certificate - AppBuilder](https://raw.githubusercontent.com/wiki/fereber/AppBuilder/images/AppBuilder-example-valid-HTTPS.jpg)
+
+## How to improve some of applications or the system on desktop?
+
+### LibreOffice
+
+1.  LibreOffice > Tools > Options... > Advanced >> Unchecked: Use a Java runtime environment
+2.  LibreOffice > Tools > Options... > Advanced >> Checked:   Enable experimental features
+3.  LibreOffice > Tools > Options... > View > Icon style: Set 'Sifr' (if libreoffice-style-sifr is installed)
+
+### Disks
+
+If disk is HDD, apply write cache setting only on root partition.
+
+Disks > Selecte the root partition (on HDD) > Drive Settings... > Write Cache tab > Enable: Apply Write Cache Setting
