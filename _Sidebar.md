@@ -1,2 +1,3 @@
 - [Readme](https://github.com/fereber/AppBuilder/blob/master/README.md)
 - [Code - AppBuilder](https://github.com/fereber/AppBuilder/blob/master/AppBuilder)
+- [How to?](https://github.com/fereber/AppBuilder/wiki/How-to%3F)
