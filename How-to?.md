@@ -22,7 +22,7 @@ So running `AppBuilder lemp` for the first time and creating the first ssl serve
 Self-signed certificates are not used for production server, but useful for localhost development!
 
 1.  Make a server block wiht TLS on localhost with command: `AppBuilder -b example.loc --ssl`
-2.  Go to chrome://settings/certificates and import the `../example.loc/letsencrypt/example.loc-local-fullchain.crt` file to the Chrome\* web browser
+2.  Go to chrome://settings/certificates and import the `../example.loc/example.loc-local-fullchain.crt` file to the Chrome\* web browser
 3.  Open your web browser and navigate to following url: <https://example.loc>
 
 \* Chrome supports the self signed certificates
